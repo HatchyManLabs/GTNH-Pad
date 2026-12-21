@@ -2,6 +2,10 @@
 
 GTNH Pad adds controller support to **GTNH 2.8.2 for Java 17–25**. You can mine, move stacks, look up recipes, and open your quest book. The mod is in development and runs on the client only.
 
+> **NOT AN OFFICIAL MINECRAFT MOD. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
+>
+> HatchyManLabs develops GTNH Pad independently of the GT New Horizons team and Sony. Contact HatchyManLabs at [hatchymanlabs@gmail.com](mailto:hatchymanlabs@gmail.com).
+
 **PS5 controllers only for now.** On Linux x86-64 with SDL2, you can use a Sony DualSense or DualSense Edge over USB. Bluetooth input is confirmed on the DualSense Edge.
 
 **Tap a D-pad direction** to run a quick action, or **hold it** to open its wheel. All four quick actions are **unassigned by default**. Set them in **Options → GTNH Pad → Taps**.
@@ -127,4 +131,6 @@ If Triangle or the triggers do nothing, check the log for `gtnhpad` and make sur
 
 ---
 
-[DualSense photo by Alex Cochrane](https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png) via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+GTNH Pad code © 2026 HatchyManLabs · [BSD 3-Clause License](LICENSE) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+
+[DualSense photo by Alex Cochrane](https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png) via Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Shown at 960 × 849 pixels.
