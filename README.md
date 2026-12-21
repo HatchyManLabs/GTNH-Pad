@@ -1,5 +1,7 @@
 # GTNH Pad
 
+<img align="right" src=".github/hatchyman-labs.png" width="120" alt="HatchyManLabs">
+
 GTNH Pad adds controller support to **GTNH 2.8.2 for Java 17–25**. You can mine, move stacks, look up recipes, and open your quest book. The mod is in development and runs on the client only.
 
 > **NOT AN OFFICIAL MINECRAFT MOD. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**

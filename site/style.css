@@ -13,8 +13,8 @@ a { color: var(--blue); text-underline-offset: 3px }
 a:hover, summary:hover { text-decoration: underline }
 a:focus-visible, summary:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px }
 .bar, nav { display: flex; align-items: center; gap: 1.6rem }
-.bar { justify-content: space-between; padding-block: 18px; border-bottom: 1px solid var(--line); font-size: .93rem }
-.bar span { font-weight: 650 }
+.bar { justify-content: space-between; padding-block: 13px; border-bottom: 1px solid var(--line); font-size: .93rem }
+.bar span { display: inline-flex; align-items: center; gap: 4px; font-weight: 650 }
 nav a { color: var(--muted); text-decoration: none }
 h1, h2 { letter-spacing: -.035em; line-height: 1.25 }
 h1 { font-size: clamp(2rem, 5vw, 2.65rem); margin: 28px 0 14px }
@@ -77,5 +77,6 @@ footer { font-size: .87rem; padding: 22px 0 30px }
 }
 @media (max-width: 390px) {
   .bar, nav { gap: .7rem; font-size: .8rem }
+  .bar span img { width: 24px; height: 24px }
   .switch { gap: 15px }
 }
