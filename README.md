@@ -4,7 +4,7 @@ GTNH Pad adds controller support to **GTNH 2.8.2 for Java 17–25**. You can min
 
 **PS5 controllers only for now.** On Linux x86-64 with SDL2, you can use a Sony DualSense or DualSense Edge over USB. Bluetooth input is confirmed on the DualSense Edge.
 
-We're adding separate bindings for the **DualSense Edge back paddles**. Both paddles are **unassigned by default**, so you can choose an action for either one or leave both unused.
+The **DualSense Edge back paddles** are **unassigned by default**. Open **Options → GTNH Pad → Paddles** to set either one.
 
 <p align="center">
   <img src="site/tool-mode.png" width="52%" alt="GTNH Pad in Minecraft with Tool mode selected on the D-pad Down wheel">
@@ -46,6 +46,7 @@ Enter a Survival world and stand on foot with both sticks centered.
 | Create (left of touchpad) | Open Better Questing | Inactive |
 | D-pad Up / Down / Left | Hold for a customizable eight-slot action wheel | Inactive |
 | D-pad Right | Hold for the two backpack choices | Inactive |
+| Edge back paddles | Run the assigned action once per press on foot | Inactive |
 | R2 | Squeeze once to attack, hold to mine | Right-click |
 | L2 | Use an item, interact, or place a block | Hold Shift |
 | L1 / R1 | Previous / next hotbar slot, one step per press | Scroll up / down one step |
@@ -87,10 +88,11 @@ Open **Options → GTNH Pad** or **Mods → GTNH Pad → Config**. From a world,
 
 - **Inputs** has independent movement, look and cursor deadzones. Trigger press and release thresholds apply to both triggers in gameplay and inventory. The bars show live input. Keep release below press so slight trigger motion won't repeat an action.
 - **D-pad Up**, **D-pad Down** and **D-pad Left** each have eight slots. Select a direction, then choose one of 23 built-in actions or Empty. The second page includes the backpack equipment slot, offhand swap, Pick Block and settings.
+- **Paddles** lets you assign the left and right Edge back buttons independently. Select one, choose a built-in action or **Choose from Controls...**, then press **Done**. Select **Empty** to clear one paddle or **Reset paddles** to clear both. If your Edge profile already maps a paddle to another button, leave that paddle empty here to avoid duplicate actions.
 - **Choose from Controls...** lists the game's bindings, including unbound actions. Browse by category with L1 and R1 to page through the list, or type an action, category or key to search. Press Cross or click a result.
 - **Done** applies all tabs and saves to `config/gtnhpad.properties` in the current instance. **Cancel** discards edits. Existing assignments are preserved on upgrade. Choose **Reset wheel** on a tab to load its presets, then **Done** to keep them.
 
-You can switch between the controller and keyboard or mouse at any time. Wheel assignments leave your key bindings alone and follow an action if you change its key later. A wheel sends one tap during gameplay. Normal modifiers such as Ctrl still apply. Some actions need a certain item, a particular screen, a sustained hold or a physical key. Try a built-in shortcut when available.
+You can switch between the controller and keyboard or mouse at any time. Wheel and paddle assignments leave your key bindings alone and follow an action if you change its key later. Each shortcut sends one tap during gameplay. Normal modifiers such as Ctrl still apply. Some actions need a certain item, a particular screen, a sustained hold or a physical key. Try a built-in shortcut when available.
 
 ## Try the inventory controls
 
@@ -114,7 +116,6 @@ If Triangle or the triggers do nothing, check the log for `gtnhpad` and make sur
 
 ## Future features
 
-- **In development** — Assign separate actions to the two DualSense Edge back paddles. Both start unassigned.
 - **Still to test** — Reconnecting the Edge over Bluetooth during play and using Bluetooth with the standard DualSense.
 - **Proposed** — Tap a D-pad direction for a shortcut or hold it for the wheel. Xbox and Nintendo Switch Pro controller support are also under consideration.
 - **For later** — Dedicated Matter Manipulator controls for players past HV.
