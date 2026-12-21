@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="GTNH Pad is a client-side mod for PS5 controllers only. See controls and setup for GTNH 2.8.2, Java 17–25 on Linux x86-64.">
+  <title>GTNH Pad · PS5 controls for GTNH 2.8.2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <header class="wrap bar">
+    <span>HatchyManLabs</span>
+    <nav aria-label="Main">
+      <a href="#controls">Controls</a>
+      <a href="#setup">Setup</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title">GTNH Pad</h1>
+      <p>GTNH Pad adds controller support to <strong>GTNH 2.8.2 for Java 17–25</strong>. You can mine, move stacks, check recipes, and open your quest book. The mod is in development and runs on the client only.</p>
+      <p><strong>PS5 controllers only for now.</strong> Use a DualSense or DualSense Edge over USB on Linux x86-64 with SDL2. The Edge also works over Bluetooth.</p>
+      <figure>
+        <div class="photos">
+          <a href="tool-mode.png"><img src="tool-mode.png" width="960" height="720" alt="GTNH Pad in Minecraft with Tool mode highlighted on the D-pad Down wheel"></a>
+          <a href="dualsense.png"><img src="dualsense.png" width="960" height="849" alt="White PS5 DualSense controller"></a>
+        </div>
+        <figcaption>To change modes on a compatible GregTech tool, hold <strong>D-pad Down</strong>, tilt the right stick toward <strong>Tool mode</strong>, then release the D-pad. You can customize the wheel layout in settings.</figcaption>
+      </figure>
+    </section>
+    <section id="controls" class="block">
+      <h2>Controls</h2>
+      <fieldset>
+        <legend class="visually-hidden">Choose a control layout</legend>
+        <input class="visually-hidden" type="radio" id="play" name="mode" checked>
+        <input class="visually-hidden" type="radio" id="inventory" name="mode">
+        <input class="visually-hidden" type="radio" id="wheels" name="mode">
+        <div class="switch">
+          <label for="play">Gameplay</label>
+          <label for="inventory">Inventory</label>
+          <label for="wheels">D-pad</label>
+        </div>
+        <div class="layout game">
+          <h3 class="visually-hidden">Gameplay</h3>
+          <dl>
+            <div><dt>Left stick</dt><dd>Move. Tap forward twice to sprint.</dd></div>
+            <div><dt>Right stick</dt><dd>Look around</dd></div>
+            <div><dt><span class="cross">×</span> Cross</dt><dd>Jump</dd></div>
+            <div><dt><span class="circle">○</span> Circle</dt><dd>Hold to sneak or tap to dismount</dd></div>
+            <div><dt><span class="triangle">△</span> Triangle</dt><dd>Open inventory</dd></div>
+            <div><dt><span class="square">□</span> Square</dt><dd>Swap hands with Backhand</dd></div>
+            <div><dt>R2</dt><dd>Attack or hold to mine</dd></div>
+            <div><dt>L2</dt><dd>Use an item, interact, or place a block</dd></div>
+            <div><dt>L1 / R1</dt><dd>Previous or next hotbar slot</dd></div>
+            <div><dt>L3 / R3</dt><dd>L3 picks a block. R3 toggles sneak.</dd></div>
+            <div><dt>Create</dt><dd>Open Better Questing</dd></div>
+            <div><dt>Options</dt><dd>Pause or resume</dd></div>
+          </dl>
+          <p class="tip">After closing a menu, release the buttons and center both sticks to resume play.</p>
+        </div>
+        <div class="layout items">
+          <h3 class="visually-hidden">Inventory</h3>
+          <dl>
+            <div><dt>Either stick</dt><dd>Move the cursor</dd></div>
+            <div><dt><span class="cross">×</span> Cross</dt><dd>Left-click a slot, machine button, or NEI recipe</dd></div>
+            <div><dt>R2</dt><dd>Right-click to split a stack or place one item</dd></div>
+            <div><dt>L2 + Cross</dt><dd>Shift-click to transfer a stack</dd></div>
+            <div><dt>L1 / R1</dt><dd>Scroll one step up or down</dd></div>
+            <div><dt><span class="square">□</span> Square</dt><dd>Tap to find stored items. Hold for 0.4 seconds to find placed blocks.</dd></div>
+            <div><dt><span class="circle">○</span> Circle</dt><dd>Go back one step with an empty cursor</dd></div>
+            <div><dt>Options</dt><dd>Send Escape</dd></div>
+          </dl>
+          <p class="tip">Use Circle when carrying items. It keeps the inventory open until you put them down. Options can drop items if your inventory is full.</p>
+        </div>
+        <div class="layout radial">
+          <h3 class="visually-hidden">D-pad wheels</h3>
+          <p>On foot, hold a direction on the D-pad. Tilt the right stick toward a label, then <strong>release the D-pad first</strong>. Center the stick afterward. Press Circle to cancel. The game keeps running while you choose.</p>
+          <dl>
+            <div><dt>↑ Up</dt><dd>Camera, HUD, WAILA, and map display. Tilt down for GTNH Pad settings.</dd></div>
+            <div><dt>↓ Down</dt><dd>Tool mode, block recipes and uses, Nutrition, Baubles, backpack slot, mob info, and calculator</dd></div>
+            <div><dt>← Left</dt><dd>Tilt up for JourneyMap. Choose waypoints, zoom, minimap, or ore and fluid overlays.</dd></div>
+            <div><dt>→ Right</dt><dd>Tilt left for the standard backpack or right for the Adventure Backpack.</dd></div>
+          </dl>
+          <p class="tip">Each of the three editable wheels has eight slots. In <strong>Options → GTNH Pad</strong>, pick a slot and select a built-in action or <strong>Choose from Controls...</strong> to assign a single key tap.</p>
+        </div>
+      </fieldset>
+    </section>
+    <section id="setup" class="block">
+      <h2>Setup guide</h2>
+      <ol>
+        <li><h3>Check your instance</h3><p>Use <strong>GTNH 2.8.2 for Java 17–25</strong> with Minecraft 1.7.10 and Forge 10.13.4.1614. Install GTNH Pad on your client only.</p></li>
+        <li><h3>Install the mod</h3><p>Once you have the GTNH Pad JAR, close the game and copy the JAR into your instance’s <code>.minecraft/mods</code> folder.</p></li>
+        <li><h3>Connect the controller</h3><p>Plug in your controller or pair your DualSense Edge over Bluetooth. Launch the pack, open <strong>Options → GTNH Pad</strong>, and move a stick to check the input bars.</p></li>
+      </ol>
+    </section>
+    <section id="faq" class="block">
+      <h2>FAQ</h2>
+      <details>
+        <summary>Can I use another controller?</summary>
+        <p>GTNH Pad supports Sony’s DualSense and DualSense Edge over USB. Bluetooth input is confirmed on the DualSense Edge.</p>
+      </details>
+      <details>
+        <summary>What do the DualSense Edge back paddles do?</summary>
+        <p>Separate paddle bindings are in development. Both paddles are <strong>unassigned by default</strong>, so you can choose an action for either one or leave both unused.</p>
+      </details>
+      <details>
+        <summary>Do I still need a keyboard or mouse?</summary>
+        <p>Keep a keyboard handy for typing and steering vehicles. Use the touchpad or mouse to drag items and to click in the Creative inventory.</p>
+      </details>
+      <details>
+        <summary>How do I tune stick drift or trigger sensitivity?</summary>
+        <p>Open <strong>Options → GTNH Pad → Inputs</strong>. Set each stick deadzone just above the movement you see at rest. Keep the trigger release threshold below the press threshold, then choose <strong>Done</strong> to save.</p>
+      </details>
+      <details>
+        <summary>Why don’t Triangle or the triggers work?</summary>
+        <p>Check for <strong>Controller connected</strong> in GTNH Pad settings. Center the sticks and release both triggers. In Controls, make sure Inventory, Attack, and Use Item each have a unique key binding.</p>
+      </details>
+    </section>
+  </main>
+  <footer class="wrap">
+    <p><a href="https://commons.wikimedia.org/wiki/File:Playstation_DualSense_Controller.png">DualSense photo by Alex Cochrane</a> via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</p>
+  </footer>
+</body>
+</html>
