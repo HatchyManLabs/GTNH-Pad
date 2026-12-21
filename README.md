@@ -4,7 +4,9 @@ GTNH Pad adds controller support to **GTNH 2.8.2 for Java 17–25**. You can min
 
 **PS5 controllers only for now.** On Linux x86-64 with SDL2, you can use a Sony DualSense or DualSense Edge over USB. Bluetooth input is confirmed on the DualSense Edge.
 
-The **DualSense Edge back paddles** are **unassigned by default**. Open **Options → GTNH Pad → Paddles** to set either one.
+**Tap a D-pad direction** to run a quick action, or **hold it** to open its wheel. All four quick actions are **unassigned by default**. Set them in **Options → GTNH Pad → Taps**.
+
+The **DualSense Edge back paddles** are also **unassigned by default**. Open **Options → GTNH Pad → Paddles** to set either one.
 
 <p align="center">
   <img src="site/tool-mode.png" width="52%" alt="GTNH Pad in Minecraft with Tool mode selected on the D-pad Down wheel">
@@ -44,8 +46,8 @@ Enter a Survival world and stand on foot with both sticks centered.
 | Square | Swap hands through Backhand | Tap to find stored items, hold to find a placed block |
 | Options (right of touchpad) | Open the pause menu | Escape, including resuming from pause |
 | Create (left of touchpad) | Open Better Questing | Inactive |
-| D-pad Up / Down / Left | Hold for a customizable eight-slot action wheel | Inactive |
-| D-pad Right | Hold for the two backpack choices | Inactive |
+| D-pad Up / Down / Left | Tap for an assigned quick action or hold for an eight-slot wheel | Inactive |
+| D-pad Right | Tap for an assigned quick action or hold for the backpack wheel | Inactive |
 | Edge back paddles | Run the assigned action once per press on foot | Inactive |
 | R2 | Squeeze once to attack, hold to mine | Right-click |
 | L2 | Use an item, interact, or place a block | Hold Shift |
@@ -63,9 +65,11 @@ By default, squeeze a trigger halfway to activate it. Release to a quarter of it
 
 ## Use the wheels
 
-Stand on foot with the HUD visible and finish using any item. Hold a D-pad direction, tilt the right stick toward a label, then **release the D-pad while the stick is still tilted**. Center the stick afterward to resume looking. Center it before releasing or press Circle to cancel. The game keeps running while the wheel is visible.
+Stand on foot with the HUD visible and finish using any item. A quick tap runs the assigned action once when you release the D-pad. An unassigned tap does nothing.
 
-**D-pad Left** groups navigation and prospecting. To open JourneyMap, hold Left, tilt the right stick up and release Left. Tapping Left alone cancels.
+Hold a direction for **250 ms** to open its wheel. Tilt the right stick toward a label, then **release the D-pad while the stick is still tilted**. Center the stick afterward to resume looking. Center it before releasing or press Circle to cancel. Opening or canceling the wheel never triggers the quick action. The game keeps running while the wheel is visible.
+
+**D-pad Left** groups navigation and prospecting. For example, assign **Map** to a Left tap to open JourneyMap directly. Holding Left still opens the wheel for waypoints, zoom and overlays.
 
 **D-pad Right** gives you two choices. Tilt left for your worn standard backpack. If there's none, the equipment slot opens. The pack can take about three seconds to register a newly equipped bag. Tilt right for a held or worn Adventure Backpack. Stop sneaking to open a worn Adventure Backpack.
 
@@ -87,12 +91,13 @@ Tool mode needs a compatible tool, such as a GregTech bronze wrench. Block recip
 Open **Options → GTNH Pad** or **Mods → GTNH Pad → Config**. From a world, hold D-pad Up, tilt the right stick down and release Up. Either stick moves the pointer on this page and Cross clicks. Use the touchpad to drag sliders or tap the minus and plus buttons for 1% steps.
 
 - **Inputs** has independent movement, look and cursor deadzones. Trigger press and release thresholds apply to both triggers in gameplay and inventory. The bars show live input. Keep release below press so slight trigger motion won't repeat an action.
+- **Taps** lets you assign a quick action to Up, Down, Left or Right. Select a direction, pick a built-in action or **Choose from Controls...**, then press **Done**. Select **Empty** to clear one direction or **Reset taps** to clear all four. The wheels keep their assignments.
 - **D-pad Up**, **D-pad Down** and **D-pad Left** each have eight slots. Select a direction, then choose one of 23 built-in actions or Empty. The second page includes the backpack equipment slot, offhand swap, Pick Block and settings.
 - **Paddles** lets you assign the left and right Edge back buttons independently. Select one, choose a built-in action or **Choose from Controls...**, then press **Done**. Select **Empty** to clear one paddle or **Reset paddles** to clear both. If your Edge profile already maps a paddle to another button, leave that paddle empty here to avoid duplicate actions.
 - **Choose from Controls...** lists the game's bindings, including unbound actions. Browse by category with L1 and R1 to page through the list, or type an action, category or key to search. Press Cross or click a result.
 - **Done** applies all tabs and saves to `config/gtnhpad.properties` in the current instance. **Cancel** discards edits. Existing assignments are preserved on upgrade. Choose **Reset wheel** on a tab to load its presets, then **Done** to keep them.
 
-You can switch between the controller and keyboard or mouse at any time. Wheel and paddle assignments leave your key bindings alone and follow an action if you change its key later. Each shortcut sends one tap during gameplay. Normal modifiers such as Ctrl still apply. Some actions need a certain item, a particular screen, a sustained hold or a physical key. Try a built-in shortcut when available.
+You can switch between the controller and keyboard or mouse at any time. Quick actions, wheels and paddles leave your key bindings alone and follow an action if you change its key later. Each shortcut sends one tap during gameplay. Normal modifiers such as Ctrl still apply. Some actions need a certain item, a particular screen, a sustained hold or a physical key. Try a built-in shortcut when available.
 
 ## Try the inventory controls
 
@@ -117,7 +122,7 @@ If Triangle or the triggers do nothing, check the log for `gtnhpad` and make sur
 ## Future features
 
 - **Still to test** — Reconnecting the Edge over Bluetooth during play and using Bluetooth with the standard DualSense.
-- **Proposed** — Tap a D-pad direction for a shortcut or hold it for the wheel. Xbox and Nintendo Switch Pro controller support are also under consideration.
+- **Proposed** — Xbox and Nintendo Switch Pro controller support are under consideration.
 - **For later** — Dedicated Matter Manipulator controls for players past HV.
 
 ---
